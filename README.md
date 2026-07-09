@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Angel Jose Koyikara 👋 
+### M.Sc. Student in Cybersecurity | Data & Business Analytics
 
-<!--
-**ajk200623-dot/ajk200623-dot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> A dedicated postgraduate student pursuing an M.Sc. in Cybersecurity, with a strong academic focus on Data Analytics . Passionate about leveraging data-driven insights to analyze security threats, evaluate business risks, and strengthen information systems.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Academic Focus & Core Skills
+
+*   **Cybersecurity Foundations:** Network Security, Information Security Management, Fundamentals of Cryptography
+*   **Data & Business Analytics:** Data Staging & Modeling, Advanced Excel (VLOOKUP, XLOOKUP, Data Validation), Statistical Analysis, Data Warehousing Concepts
+*   **Legal & Compliance:** Foundational knowledge of Cyber Laws, risk assessment, and data governance frameworks
+
+---
+
+### 📚 Academic, Lab & Analytics Projects
+
+*   **[Data Analytics / Business Case Study](https://github.com/ajk200623-dot/)** - A brief line describing a spreadsheet model, data mart staging project, or business reporting analysis you have worked on.
+
+---
+
+### 🤝 Let's Connect
+
+*   **LinkedIn:** www.linkedin.com/in/angel-jose-koyikara
+*   **Email:** ajk200623@gmail.com
