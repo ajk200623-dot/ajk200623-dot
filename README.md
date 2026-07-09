@@ -12,10 +12,7 @@
 *   **Legal & Compliance:** Foundational knowledge of Cyber Laws, risk assessment, and data governance frameworks
 
 ---
-
-### 📚 Academic, Lab & Analytics Projects
-
-*   **[Data Analytics / Business Case Study](https://github.com/ajk200623-dot/)** - A brief line describing a spreadsheet model, data mart staging project, or business reporting analysis you have worked on.
+###Academic, Lab & Analytics Projects section
 
 ---
 
