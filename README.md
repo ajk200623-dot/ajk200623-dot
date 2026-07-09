@@ -12,9 +12,9 @@
 *   **Legal & Compliance:** Foundational knowledge of Cyber Laws, risk assessment, and data governance frameworks
 
 ---
-###Academic, Lab & Analytics Projects section
+### Featured Projects
 
-Mental Health Awareness Dashboard : (https://github.com/ajk200623-dot/mental-Health-awareness-Dashboard-)
+Mental Health Awareness Dashboard : (https://github.com/ajk200623-dot/mental-Health-awareness-Dashboard-)  Designed an end-to-end data analytics pipeline to track behavioral wellness indicators while implementing rigorous data anonymization to protect user privacy.
 
 ---
 
