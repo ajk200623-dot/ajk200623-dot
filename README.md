@@ -14,7 +14,22 @@
 ---
 ### Featured Projects
 
-Mental Health Awareness Dashboard : (https://github.com/ajk200623-dot/mental-Health-awareness-Dashboard-)  Designed an end-to-end data analytics pipeline to track behavioral wellness indicators while implementing rigorous data anonymization to protect user privacy.
+Mental Health Awareness Dashboard 
+
+(https://github.com/ajk200623-dot/mental-Health-awareness-Dashboard-)  
+Designed an end-to-end data analytics pipeline to track behavioral wellness indicators while implementing rigorous data anonymization to protect user privacy.
+
+SOC Home Lab
+
+A security monitoring lab built with Wazuh 4.12.
+
+- Wazuh server on Ubuntu, running in VMware Workstation
+- Windows 11 endpoint monitoring with a Wazuh agent
+- Real-time File Integrity Monitoring
+- Vulnerability detection
+- CIS benchmark configuration assessment
+
+https://github.com/ajk200623-dot/SOC-home-lab
 
 ---
 
